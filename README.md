@@ -1,5 +1,4 @@
 # Resources
-A collection of useful research datasets.
 
 ## Chlorophyll & Water Quality
 
